@@ -6,7 +6,7 @@ defineEmits<{ refresh: [] }>()
 // timestamp instead of asserted with a permanently "live" indicator.
 const generatedAt = computed(() => new Date(props.generatedAt))
 const updatedAgo = useTimeAgo(generatedAt)
-const now = useTimestamp({ interval: 10_000 })
+const now = useTimestamp({ scheduler: update => useIntervalFn(update, 10_000) })
 // Judged against what rebuilds the site: the Pages workflow, on a 10-minute cron.
 const isFresh = computed(() => now.value - generatedAt.value.getTime() < 15 * 60_000)
 </script>
