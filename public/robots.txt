@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://prs.wayne.is-a.dev/sitemap.xml

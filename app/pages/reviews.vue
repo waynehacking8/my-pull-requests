@@ -29,7 +29,10 @@ const stats = computed(() => ({
 }))
 
 const origin = useRuntimeConfig().public.siteUrl || useRequestURL().origin
+useHead({ link: [{ rel: 'canonical', href: `${origin}/reviews/` }] })
 useSeoMeta({
+  ogUrl: `${origin}/reviews/`,
+  ogType: 'profile',
   title: 'Wayne Chiu · Reviews',
   description: 'Pull requests, issues and RFCs by others that I reviewed or commented on.',
   ogTitle: 'Wayne Chiu · Reviews',

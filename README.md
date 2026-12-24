@@ -1,15 +1,18 @@
-# Showcase your Open Source Contributions 🤍
+# Pull requests, on one page
 
-Create a website with an RSS feed of your recent GitHub pull requests across the Open Source projects you contribute to.
+[prs.wayne.is-a.dev](https://prs.wayne.is-a.dev/) lists my pull requests to open source projects such as vLLM, SGLang,
+TensorRT-LLM and FlashInfer, and the pull requests, issues and RFCs by others that I reviewed. It rebuilds every 10 minutes.
 
-![atinux-pull-requests](https://github.com/user-attachments/assets/cfa82cc2-51af-4fd4-9012-1f8517dd370f)
+![Wei-Cheng (Wayne) Chiu is contributing](public/og.png)
 
-Demo: https://prs.atinux.com
+The same data for programs: [`/api/contributions.json`](https://prs.wayne.is-a.dev/api/contributions.json),
+[`/api/reviews.json`](https://prs.wayne.is-a.dev/api/reviews.json), [RSS](https://prs.wayne.is-a.dev/feed.xml) and
+[`/llms.txt`](https://prs.wayne.is-a.dev/llms.txt).
 
 ## Features
 
-- List the 50 most recent pull requests you've contributed to.
-- RSS feed
+- Your pull requests (the 50 most recent, or `PR_COUNT`), and the threads by others that you reviewed or commented on
+- RSS feed, sitemap and llms.txt
 - Only add your GitHub token to get started
 
 ## Setup
@@ -75,7 +78,7 @@ pnpm exec nuxi generate
 
 ## Credits
 
-This project is inspired by [Anthony Fu](https://github.com/antfu)'s [releases.antfu.me](https://github.com/antfu/releases.antfu.me) project.
+A fork of [atinux/my-pull-requests](https://github.com/atinux/my-pull-requests), which is inspired by [Anthony Fu](https://github.com/antfu)'s [releases.antfu.me](https://github.com/antfu/releases.antfu.me) project.
 
 ## License
 

@@ -13,7 +13,11 @@ const { revalidate } = useLiveRecords()
 
 // Prerendered pages see the build host, so the public origin comes from config.
 const origin = useRuntimeConfig().public.siteUrl || useRequestURL().origin
+// Pages answers with a trailing slash, so that is the address to index.
+useHead({ link: [{ rel: 'canonical', href: `${origin}/` }] })
 useSeoMeta({
+  ogUrl: `${origin}/`,
+  ogType: 'profile',
   title: 'Wayne Chiu',
   description: 'Upstream pull requests to TensorRT-LLM, vLLM, SGLang and FlashInfer.',
   ogTitle: 'Wayne Chiu',
